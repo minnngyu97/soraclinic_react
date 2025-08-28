@@ -1,91 +1,80 @@
-I can see you have a React project called "SoRa_React" with a comprehensive structure. Let me help you understand how to use this project by examining the key files and providing usage instructions.
+📦 Dependencies
 
+이 프로젝트는 다음과 같은 주요 라이브러리와 도구들을 사용합니다.
 
-[4 tools called]
+🔑 주요 라이브러리
 
-Based on my examination of your SoRa_React project, here's a comprehensive usage guide:
+Radix UI: 접근성이 보장된 스타일 없는 UI 컴포넌트 모음
 
-## 🚀 **SoRa_React - Usage Guide**
+React / React DOM: 사용자 인터페이스 및 DOM 렌더링
 
-### **What is SoRa_React?**
-SoRa_React is a modern React-based beauty/skin website application built with Vite, featuring a comprehensive UI component library and multiple pages including home, events, about, treatments, and admin functionality.
+React Router DOM: 선언적 라우팅 내비게이션 라이브러리
 
-### **Prerequisites**
-- Node.js (version 18 or higher recommended)
-- npm or yarn package manager
+Sass: 강력하고 구조적인 CSS 전처리기
 
-### **Installation & Setup**
+Lucide React: 오픈소스 아이콘 세트
 
-1. **Install Dependencies**
-   ```bash
-   npm install
-   ```
+date-fns: 직관적인 날짜 유틸리티
 
-2. **Start Development Server**
-   ```bash
-   npm run dev
-   ```
-   This will start the development server on `http://localhost:3000` and automatically open your browser.
+React Day Picker: 유연한 날짜 선택 컴포넌트
 
-3. **Build for Production**
-   ```bash
-   npm run build
-   ```
+React Hook Form: 폼 상태 및 유효성 관리 라이브러리
 
-### **Project Structure**
+Recharts: React 기반 차트 라이브러리
 
-```
-src/
-├── components/          # Reusable UI components
-│   ├── ui/             # Radix UI components (buttons, forms, etc.)
-│   ├── pages/          # Page components
-│   └── figma/          # Figma-related components
-├── supabase/           # Supabase backend integration
-├── styles/             # Global CSS and styling
-└── utils/              # Utility functions
-```
+Tailwind Merge: Tailwind CSS 클래스 병합 유틸리티
 
-### **Key Features**
+Clsx: 조건부 className 관리 유틸리티
 
-- **Multi-page Navigation**: Home, Events, About, Treatments
-- **Admin Dashboard**: Preview mode available
-- **Booking System**: Modal-based appointment booking
-- **Responsive Design**: Mobile-first approach
-- **Modern UI**: Built with Radix UI components and Tailwind CSS
-- **Supabase Integration**: Backend services and database
+cmdk: 커맨드 팔레트 컴포넌트
 
-### **Available Pages**
-
-1. **Home Page** (`/`) - Main landing page with contact section
-2. **Events Page** (`/event`) - Event information and updates
-3. **About Page** (`/about`) - Company information
-4. **Treatments Page** (`/treatments`) - Service offerings
-5. **Admin Dashboard** - Administrative interface (preview mode available)
-
-### **Development Commands**
-
-- `npm run dev` - Start development server
-- `npm run build` - Build for production
-- The server runs on port 3000 by default
-
-### **Technology Stack**
-
-- **Frontend**: React 18, TypeScript
-- **Build Tool**: Vite
-- **UI Components**: Radix UI, Tailwind CSS
-- **Styling**: CSS modules, Tailwind CSS
-- **Backend**: Supabase integration
-- **Forms**: React Hook Form
-- **Icons**: Lucide React
-
-### **Getting Started**
-
-1. Clone or download the project
-2. Run `npm install` to install dependencies
-3. Run `npm run dev` to start development
-4. Open `http://localhost:3000` in your browser
-5. Navigate through different pages using the navigation menu
-6. Test the booking modal functionality
-
-The project is designed to be a complete beauty/skin website with modern UI components and a responsive design. You can customize the content, styling, and functionality based on your specific needs.
-  
+📋 전체 의존성 목록
+{
+  "dependencies": {
+    "@radix-ui/react-accordion": "^1.2.3",
+    "@radix-ui/react-alert-dialog": "^1.1.6",
+    "@radix-ui/react-aspect-ratio": "^1.1.2",
+    "@radix-ui/react-avatar": "^1.1.3",
+    "@radix-ui/react-checkbox": "^1.1.4",
+    "@radix-ui/react-collapsible": "^1.1.3",
+    "@radix-ui/react-context-menu": "^2.2.6",
+    "@radix-ui/react-dialog": "^1.1.6",
+    "@radix-ui/react-dropdown-menu": "^2.1.6",
+    "@radix-ui/react-hover-card": "^1.1.6",
+    "@radix-ui/react-label": "^2.1.2",
+    "@radix-ui/react-menubar": "^1.1.6",
+    "@radix-ui/react-navigation-menu": "^1.2.5",
+    "@radix-ui/react-popover": "^1.1.6",
+    "@radix-ui/react-progress": "^1.1.2",
+    "@radix-ui/react-radio-group": "^1.2.3",
+    "@radix-ui/react-scroll-area": "^1.2.3",
+    "@radix-ui/react-select": "^2.1.6",
+    "@radix-ui/react-separator": "^1.1.2",
+    "@radix-ui/react-slider": "^1.2.3",
+    "@radix-ui/react-slot": "^1.1.2",
+    "@radix-ui/react-switch": "^1.1.3",
+    "@radix-ui/react-tabs": "^1.1.3",
+    "@radix-ui/react-toggle": "^1.1.2",
+    "@radix-ui/react-toggle-group": "^1.1.2",
+    "@radix-ui/react-tooltip": "^1.1.8",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "*",
+    "cmdk": "^1.1.1",
+    "date-fns": "^4.1.0",
+    "embla-carousel-react": "^8.6.0",
+    "input-otp": "^1.4.2",
+    "lucide-react": "^0.487.0",
+    "next-themes": "^0.4.6",
+    "react": "^18.3.1",
+    "react-day-picker": "^9.9.0",
+    "react-dom": "^18.3.1",
+    "react-hook-form": "^7.55.0",
+    "react-resizable-panels": "^2.1.7",
+    "react-router-dom": "^6.30.1",
+    "recharts": "^2.15.2",
+    "sass": "^1.91.0",
+    "sonner": "^2.0.3",
+    "tailwind-merge": "*",
+    "vaul": "^1.1.2"
+  }
+}
